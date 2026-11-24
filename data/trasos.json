@@ -1,7 +1,18 @@
 {
   "pavadinimas": "Mūsų trasos",
-  "atnaujinta": "2026-11-05",
+  "atnaujinta": "2026-11-24",
   "trasos": [
+    {
+      "id": "vilnius-ignalina-pabrdade-svencioneliai-su-upes-kirtimu",
+      "pavadinimas": "Vilnius - Ignalina, (pabrdade, svencioneliai su upes kirtimu)",
+      "data": "2026-11-21_10-05_Sat",
+      "failai": [
+        {
+          "pavadinimas": "2026-11-21_10-05_Sat",
+          "kelias": "failai/vilnius-ignalina-pabrdade-svencioneliai-su-upes-kirtimu/2026-11-21_10-05_sat.gpx"
+        }
+      ]
+    },
     {
       "id": "pakruojis-20261107",
       "pavadinimas": "Pakruojis 20261107",
