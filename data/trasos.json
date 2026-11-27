@@ -1,7 +1,17 @@
 {
   "pavadinimas": "Mūsų trasos",
-  "atnaujinta": "2026-11-24",
+  "atnaujinta": "2026-11-27",
   "trasos": [
+    {
+      "id": "ariogala",
+      "pavadinimas": "Ariogala",
+      "failai": [
+        {
+          "pavadinimas": "TECH CIKLAS 2 ETAPAS 2 FINAL",
+          "kelias": "failai/ariogala/tech-ciklas-2-etapas-2-final.gpx"
+        }
+      ]
+    },
     {
       "id": "vilnius-ignalina-pabrdade-svencioneliai-su-upes-kirtimu",
       "pavadinimas": "Vilnius - Ignalina, (pabrdade, svencioneliai su upes kirtimu)",
